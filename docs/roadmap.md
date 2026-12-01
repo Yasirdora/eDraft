@@ -6,7 +6,7 @@ would be a guess.
 
 Items move up this page only when they work in a released version.
 
-## Working (eDraft 2.2, iPhone, iPad and Mac)
+## Working (eDraft 2.4 on iPhone, iPad and Apple Vision Pro; 2.3 on the Mac)
 
 - Screenplay editing, with each element formatted as you type.
 - Final Draft (`.fdx`) and Fountain files, opened and saved in their own
@@ -30,7 +30,7 @@ Items move up this page only when they work in a released version.
   intact on save. A scene can be omitted and restored from the navigator.
 - Ideas: record a thought on iPhone or iPad and place it in a script later, on
   iPhone, iPad or the Mac.
-- English and German.
+- English, German, Spanish and French (French on the Mac from 2.4).
 
 ## In progress
 
@@ -44,8 +44,7 @@ Items move up this page only when they work in a released version.
 
 | Status | Platforms |
 |---|---|
-| On the App Store | iPhone (iOS 26 or later), iPad (iPadOS 26 or later) and Mac (macOS 26 or later), one free (preview) download |
-| In test | Apple Vision Pro |
+| On the App Store | iPhone (iOS 26 or later), iPad (iPadOS 26 or later), Mac (macOS 26 or later) and Apple Vision Pro (visionOS 26 or later), one free (preview) download |
 
 ## Planned
 

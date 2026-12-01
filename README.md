@@ -1,20 +1,21 @@
 <p align="center">
-  <img src="media/logo.svg" width="120" alt="eDraft">
+  <img src="media/logo.svg" width="150" alt="eDraft">
 </p>
 
 <h1 align="center">eDraft</h1>
 
 <p align="center">
-  A free (preview) screenwriting app for iPhone, iPad and Mac.<br>
+  A free (preview) screenwriting app for iPhone, iPad, Mac and Apple Vision Pro.<br>
   <em>No account. No eDraft server. Your scripts are files on your devices or in your own iCloud Drive.</em>
 </p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/edraft/id6816992261"><img alt="iPhone 2.2" src="media/badges/iphone-2.2.svg"></a>
-  <a href="https://apps.apple.com/app/edraft/id6816992261"><img alt="iPad 2.2" src="media/badges/ipad-2.2.svg"></a>
-  <a href="https://apps.apple.com/app/edraft/id6816992261"><img alt="Mac 2.2" src="media/badges/mac-2.2.svg"></a>
-  <img alt="Requires iOS 26, iPadOS 26 or macOS 26" src="media/badges/requires.svg">
-  <img alt="Languages: English and German" src="media/badges/languages.svg">
+  <a href="https://apps.apple.com/app/edraft/id6816992261"><img alt="iPhone 2.4" src="media/badges/iphone-2.4.svg"></a>
+  <a href="https://apps.apple.com/app/edraft/id6816992261"><img alt="iPad 2.4" src="media/badges/ipad-2.4.svg"></a>
+  <a href="https://apps.apple.com/app/edraft/id6816992261"><img alt="Mac 2.3" src="media/badges/mac-2.3.svg"></a>
+  <a href="https://apps.apple.com/app/edraft/id6816992261"><img alt="Apple Vision Pro 2.4" src="media/badges/vision-2.4.svg"></a>
+  <img alt="Requires iOS 26, iPadOS 26, macOS 26 or visionOS 26" src="media/badges/requires.svg">
+  <img alt="Languages: English, German, Spanish and French" src="media/badges/languages.svg">
   <a href="LICENSE"><img alt="Licence: proprietary" src="media/badges/licence.svg"></a>
 </p>
 
@@ -41,11 +42,12 @@ refer to the same part of a script. eDraft is built to keep them. When it saves
 a Final Draft file, it rewrites only the paragraphs you changed; everything else
 in the file, including data eDraft has no screen for, is written back as it was.
 
-eDraft 2.2 is free (preview) on the App Store; see the
+eDraft is free (preview) on the App Store; see the
 [FAQ](docs/faq.md#is-edraft-free). One download gives you the app for iPhone,
-iPad and Mac. Version 2.2 brings eDraft to iPad and gives every scene in the
-Navigator a menu of its own. Version 2.1 gave each person's notes a colour of
-their own and added labels. See the [Changelog](CHANGELOG.md).
+iPad, Mac and Apple Vision Pro. Version 2.4 is out for iPhone, iPad and Apple
+Vision Pro; the Mac still has 2.3. Version 2.4 speaks French and gives the Mac's
+script window a new toolbar; both reach the Mac when 2.4 does. Version 2.3 added Spanish and, on an iPad
+with enough room, set the script on pages. See the [Changelog](CHANGELOG.md).
 
 ## 2. Key features
 
@@ -68,12 +70,13 @@ their own and added labels. See the [Changelog](CHANGELOG.md).
   place the idea in a script as a note, action, dialogue or a new scene, on the
   iPhone, the iPad or the Mac (View > Ideas). Ideas reach your other devices
   through your own iCloud. You can also ask Siri: "Add an idea in eDraft".
-- **German.** When your iPhone, iPad or Mac is set to German, menus, windows,
-  messages and the Mac's Help are in German. INNEN. and
-  AUSSEN. start a scene heading, and the writing suggestions offer them. An
-  eDraft script can print (MEHR) and (FORTS.) instead of (MORE) and (CONT'D). A
-  new installation in a German-speaking region (Germany, Austria, Switzerland,
-  Liechtenstein, Luxembourg) starts on A4 paper.
+- **English, German, Spanish and French.** Menus, windows, messages and the Help
+  follow your device's language (French on the Mac from 2.4). The writing suggestions offer the times of day
+  in that language, and in German also INNEN. and AUSSEN. An eDraft script can
+  print its page words in German, (MEHR) and (FORTS.), Spanish, (MÁS) and
+  (CONT.), or French, (SUITE), instead of (MORE) and (CONT'D). A new
+  installation in Germany, Austria, Switzerland, Liechtenstein, Luxembourg,
+  Spain or France starts on A4 paper.
 - **Revisions.** Mark a draft when you send your script out. From then on, an
   asterisk marks each changed line, on screen, in the PDF and in print. Revision
   colours follow the order used in production: after Goldenrod come Buff, Salmon
@@ -93,11 +96,10 @@ The [Help pages](https://edraft.xyz/help) explain each feature.
 | | |
 |---|---|
 | **Price** | Free (preview) |
-| **Platforms** | iPhone, iPad and Mac, one App Store download |
-| **Version** | 2.2 (2026-11-14) |
-| **Requires** | iOS 26 or later · iPadOS 26 or later · macOS 26 or later |
-| **In test** | A version for Apple Vision Pro |
-| **Languages** | English, German |
+| **Platforms** | iPhone, iPad, Mac and Apple Vision Pro, one App Store download |
+| **Version** | 2.4 on iPhone, iPad and Apple Vision Pro (1 December 2026); 2.3 on the Mac |
+| **Requires** | iOS 26 or later · iPadOS 26 or later · macOS 26 or later · visionOS 26 or later |
+| **Languages** | English, German, Spanish, French (French on the Mac from 2.4) |
 | **Account** | None |
 | **Where scripts live** | Files on your devices, or in your own iCloud Drive |
 | **Open and save** | Final Draft (`.fdx`), Fountain, plain text, eDraft's own document (`.draft`) |
@@ -107,18 +109,18 @@ The [Help pages](https://edraft.xyz/help) explain each feature.
 
 ## 5. Verification notes
 
-These were counted for version 2.2.
+These were counted for version 2.4.
 
 | What | Result |
 |---|---|
-| Interface strings with a German translation | 983 of 983 (counted) ¹ |
-| Swift tests in the app's code | 3,861 in 348 files (counted, not run for this page) ² |
+| Interface strings translated into German, Spanish and French | 1,002 of 1,002 in each (counted) ¹ |
+| Swift tests in the app's code | 4,044 in 373 files (counted, not run for this page) ² |
 | The example `.fdx`, opened and saved without edits | Same file, byte for byte: 2,528 bytes in, 2,528 bytes out ³ |
 
-¹ Counted in the string catalogs of the code that shipped as 2.2, Siri phrases
-included. The Mac's Help is a German book of its own and is not counted here.<br>
-² XCTest methods and Swift Testing functions in the code that shipped as 2.2.<br>
-³ Checked with the code that shipped as 2.2, through the open-and-save path the
+¹ Counted in the string catalogs of the code that shipped as 2.4, Siri phrases
+included. The Help is a book of its own in each language and is not counted here.<br>
+² XCTest methods and Swift Testing functions in the code that shipped as 2.4.<br>
+³ Checked with the code that shipped as 2.4, through the open-and-save path the
 app uses. You can check it yourself: see *Example*.
 
 ## 6. Example

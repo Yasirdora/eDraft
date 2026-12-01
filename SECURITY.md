@@ -2,12 +2,12 @@
 
 ## Supported versions
 
-eDraft is on the App Store for iPhone, iPad and Mac. Fixes come as a new
+eDraft is on the App Store for iPhone, iPad, Mac and Apple Vision Pro. Fixes come as a new
 version on the App Store.
 
 | Version | Supported |
 |---|---|
-| 2.2, the latest | Yes |
+| 2.4, the latest (the Mac has 2.3 until 2.4 reaches it) | Yes |
 | Earlier versions | No. Update to the latest version from the App Store. |
 
 ## Reporting a vulnerability

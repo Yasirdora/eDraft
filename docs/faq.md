@@ -3,21 +3,21 @@
 ### Is eDraft free?
 
 Free (preview). eDraft is on the
-[App Store](https://apps.apple.com/app/edraft/id6816992261), for iPhone, iPad
-and Mac in one download. There are no in-app purchases and no account.
+[App Store](https://apps.apple.com/app/edraft/id6816992261), for iPhone, iPad,
+Mac and Apple Vision Pro in one download. There are no in-app purchases and no account.
 
 A small fee may come later, to sustain the app. eDraft will stay free for
 education.
 
 ### Which devices does it run on?
 
-iPhone (iOS 26 or later), iPad (iPadOS 26 or later) and Mac (macOS 26 or
-later). A version for Apple Vision Pro is in test.
+iPhone (iOS 26 or later), iPad (iPadOS 26 or later), Mac (macOS 26 or later) and
+Apple Vision Pro (visionOS 26 or later).
 
 ### Which languages does it speak?
 
-English and German. When your iPhone, iPad or Mac is set to German, menus, windows,
-messages and the Mac's Help are in German.
+English, German, Spanish and French (French on the Mac from version 2.4). Menus,
+windows, messages and the help follow your device's language.
 
 ### What file formats does it use?
 

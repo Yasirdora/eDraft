@@ -2,9 +2,75 @@
 
 Notable changes to eDraft are recorded in this file, in the shape described by
 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). eDraft is one App Store
-download for iPhone, iPad and Mac, free (preview); each release says which devices it
+download for iPhone, iPad, Mac and Apple Vision Pro, free (preview); each release says which devices it
 reached.
 No release so far has supported Word (`.docx`) files; support is planned.
+
+## 2.4 - 2026-12-01 (iPhone, iPad and Apple Vision Pro)
+
+Version 2.4 speaks French and gives the Mac's script window a new toolbar.
+The Mac still has 2.3; the changes below reach it when 2.4 does.
+
+### Added
+
+- **French.** eDraft and its help are in French.
+- **French page words.** A script can print (SUITE) and SUPPRIMÉE. Scripts with
+  these page words open read-only in eDraft 2.3.
+- **French times of day**, such as JOUR and NUIT, in French scripts.
+- **Mac:** File > Share sends a script with the sharing services on your Mac.
+
+### Changed
+
+- **Tab** accepts a suggestion that is showing at the end of the line first;
+  press Tab again to change the element. On iPhone, iPad and Apple Vision Pro,
+  with a hardware keyboard.
+- The title page of a new script says Untitled Screenplay in the language eDraft
+  is using.
+- A new installation starts on A4 when the region is Spain or France.
+- VoiceOver reads a writing suggestion once, followed by the word "suggestion".
+- **Mac:** Find sits beside Revisions, Script Info has its own button, and Title
+  Page, Share, Export and Print are in the More menu.
+- **Mac:** Back sits over the open sidebar. When the sidebar is closed, choose
+  File > Back to the Library.
+
+## 2.3 - 2026-11-19 (iPhone, iPad and Mac)
+
+Version 2.3 speaks Spanish and shows the script on pages on iPad when there is
+room.
+
+### Added
+
+- **Spanish.** eDraft and its help are in Spanish.
+- **Spanish page words.** A script can print (MÁS), (CONT.) and OMITIDA. Scripts
+  with these page words open read-only in eDraft 2.2.
+- **Spanish times of day**, such as DÍA and NOCHE.
+- **iPad:** when the script column is wide enough, the script sits on pages, as
+  on the Mac.
+- **iPhone and iPad:** Page Words has its own sheet with a sample of the page, in
+  the More menu under Script Options.
+
+### Changed
+
+- **iPhone:** in the Navigator, the line that sums up scenes and cast stays at
+  the bottom of the sheet.
+- **iPhone and iPad:** after you read a script, an idea you record from the
+  library is filed for the scene you read last.
+- **Mac:** when a column opens beside the page, the page fits the room that is
+  left.
+
+### Fixed
+
+- When you delete, duplicate or copy a scene, an act, a synopsis or a page break
+  in front of it stays where it is.
+- **Mac:** a pause when eDraft comes to the front.
+- **Mac:** Undo reverses a scene command made from the Navigator's menu while you
+  are in Find Scene.
+- **Mac:** an idea you delete also leaves your other devices, even if the first
+  attempt to update iCloud failed.
+
+## 2.2 - 2026-11-16 (Apple Vision Pro)
+
+The first version for Apple Vision Pro, in the same App Store download.
 
 ## 2.2 - 2026-11-14 (iPhone, iPad and Mac)
 

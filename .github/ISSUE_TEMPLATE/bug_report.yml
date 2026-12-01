@@ -26,7 +26,7 @@ body:
     attributes:
       label: Version and platform
       description: Which version of eDraft, on which device, and which system version? You find the version in Settings (iPhone and iPad) or in eDraft > About eDraft (Mac).
-      placeholder: "e.g. 2.2, iPad, iPadOS 26.1"
+      placeholder: "e.g. 2.4, iPad, iPadOS 26.1"
     validations:
       required: false
 
